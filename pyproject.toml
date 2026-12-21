@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "anchoraudit-mrv"
 version = "1.0.0"
-description = "Device-anchored irrigation log auditor for low-emission rice MRV (FAO-56 digital shadow)"
+description = "Simulation code for: Limits of physical audit of irrigation logs and conditions for device anchoring in measurement, reporting, and verification of low-emission rice"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
@@ -16,7 +16,7 @@ authors = [
   { name = "Truong Khanh Duy" },
   { name = "Nguyen Tuong Tri", email = "ntuongtri@hueuni.edu.vn" },
 ]
-keywords = ["AWD", "MRV", "carbon credits", "rice", "FAO-56", "digital shadow"]
+keywords = ["AWD", "MRV", "carbon credits", "rice", "FAO-56", "device anchoring"]
 dependencies = [
   "numpy>=1.24.0",
   "scipy>=1.10.0",

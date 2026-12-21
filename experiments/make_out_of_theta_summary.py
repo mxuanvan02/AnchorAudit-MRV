@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Tổng hợp thí nghiệm NGOÀI Θ thành outputs/_out_of_theta_summary.json.
+"""Tổng hợp thử nghiệm mô phỏng NGOÀI Θ thành outputs/_out_of_theta_summary.json.
 
 VÌ SAO CÓ FILE NÀY
 ==================
-Đoạn "Kiểm tra ngoài Θ" (Mục 3.2) in sáu tỷ lệ: 17/42, 0/42, 1/42 (báo oan trên
+Đoạn "Kiểm tra ngoài Θ" (Mục 3.1.3) in sáu tỷ lệ: 17/42, 0/42, 1/42 (cảnh báo giả trên
 nhật ký trung thực) và 6/20, 0/20, 1/20 (phát hiện trên tấn công dịch thời điểm),
-cùng 42/42 cho hai kiểu gian lận thô. Các tỷ lệ đó là SỐ DẪN XUẤT: chúng không
+cùng 42/42 cho hai kiểu gian lận cơ bản. Các tỷ lệ đó là SỐ DẪN XUẤT: chúng không
 nằm nguyên văn trong CSV nào, mà cộng từ cờ của từng dòng. Nếu chỉ commit CSV
 thô, người phản biện không tự kiểm được con số in trong bài.
 
@@ -92,7 +92,7 @@ def main() -> int:
         }
 
     doc = {
-        "_what": "Tổng hợp thí nghiệm 'kiểm tra ngoài Θ' (Mục 3.2). Mọi giá trị "
+        "_what": "Tổng hợp thử nghiệm mô phỏng 'kiểm tra ngoài Θ' (Mục 3.1.3). Mọi giá trị "
                  "cộng từ cờ từng dòng của hai CSV nguồn; không nhập tay.",
         "_source": {
             "honest": "outputs/out_of_theta.csv (experiments/out_of_theta_probe.py)",

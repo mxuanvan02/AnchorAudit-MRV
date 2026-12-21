@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Fetch real ERA5 hourly weather for the K1 (TwinGate) irrigation study.
+"""Fetch ERA5 hourly weather data for the Mekong Delta irrigation audit simulation.
 
-K1 needs a FIELD WATER BALANCE (FAO-56 style), which requires more than the
-temperature-only series cached by the RABS reproduction. This script pulls the
-five variables the FAO-56 reference evapotranspiration needs, plus rainfall:
+This script pulls five variables required by the hourly FAO-56 water balance
+model, plus precipitation:
 
     temperature_2m        [deg C]
     relative_humidity_2m  [%]
@@ -15,9 +14,8 @@ Source: Open-Meteo historical weather API, which serves the ERA5 reanalysis.
 No API key. Deterministic: the same (lat, lon, year) always returns the same
 ERA5 grid series, so the whole pipeline is reproducible without credentials.
 
-Station coordinates are copied verbatim from the RABS reproduction fetch script
-(/home/hitokiri/rabs_repro_20260702_112319/data/fetch_era5_vn.py) so that this
-study and the two published papers share one definition of "Mekong delta zone".
+Station coordinates represent three Mekong Delta sites (Can Tho, Soc Trang,
+and Ca Mau).
 
 Usage:
     python3 data/fetch_era5_multi.py                    # all stations, YEAR below

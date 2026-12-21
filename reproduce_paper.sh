@@ -40,5 +40,7 @@ echo "   outputs/sweep_dry_threshold.csv         OK (Table 5)"
 "$PY" experiments/out_of_theta_fraud.py > /dev/null
 "$PY" experiments/make_out_of_theta_summary.py > /dev/null
 echo "   outputs/_out_of_theta_summary.json      OK (Out-of-Theta check)"
+"$PY" experiments/make_verified_numbers.py > /dev/null
+echo "   outputs/_verified_numbers.json          OK (Verified table stats)"
 
-echo "[4/4] Done. All paper tables verified in outputs/."
+echo "[4/4] Done. All simulation outputs verified in outputs/."

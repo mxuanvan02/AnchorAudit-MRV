@@ -1,5 +1,5 @@
 {
- "_what": "Tổng hợp thí nghiệm 'kiểm tra ngoài Θ' (Mục 3.2). Mọi giá trị cộng từ cờ từng dòng của hai CSV nguồn; không nhập tay.",
+ "_what": "Tổng hợp thử nghiệm mô phỏng 'kiểm tra ngoài Θ' (Mục 3.1.3). Mọi giá trị cộng từ cờ từng dòng của hai CSV nguồn; không nhập tay.",
  "_source": {
   "honest": "outputs/out_of_theta.csv (experiments/out_of_theta_probe.py)",
   "fraud": "outputs/out_of_theta_fraud.csv (experiments/out_of_theta_fraud.py)"
